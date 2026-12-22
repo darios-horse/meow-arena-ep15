@@ -1,0 +1,31 @@
+﻿ID,排名,选手,来源,客户端/档位或套餐,分:秒,单挑,混战,综合,源码
+gptfull,1,GPT-6.3 满血档,原榜,Codex / persistent（持续模式）,≈119:54,+827.9,+359.7,+593.8,full30/upstream/bots/gptfull/player.cpp
+gptnormal,2,GPT-6.3 正常档,原榜,Codex / persistent（持续模式）,≈59:42,+684.0,+421.6,+552.8,full30/upstream/bots/gptnormal/player.cpp
+nova,3,GPT-6.3 Astra Low,补测,Codex · Pro $100,59:15,+617.4,+386.7,+502.0,astra-low/player.cpp
+opus56,4,Claude Opus 5.6,原榜,Claude Code / max,≈54:54,+476.1,+409.6,+442.8,full30/upstream/bots/opus56/player.cpp
+opus56X,5,Claude Opus 5.6 XHigh,补测,Claude Code · Pro,51:46,+380.0,+209.8,+294.9,claude-opus56-xhigh/player.cpp
+gptfish,6,GPT-6.3 十分钟档,原榜,Codex / low,≈10:00,+238.9,+303.7,+271.3,full30/upstream/bots/gptfish/player.cpp
+helium,7,Gemini Helium,原榜,Antigravity / xhigh,≈52:30,+337.5,+187.2,+262.3,full30/upstream/bots/helium/player.cpp
+neonX,8,Gemini 4 Neon XHigh,补测,Antigravity · AI Pro,58:27,+358.2,+48.0,+203.1,gemini-neon-xhigh/player.cpp
+deepseek,9,DeepSeek V4.1-Flash-1214,原榜,dsh / max,≈46:06,+212.5,+107.8,+160.1,full30/upstream/bots/deepseek/player.cpp
+opus,10,Claude Opus 5.5,原榜,Claude Code / max,≈49:18,+166.4,+26.9,+96.6,full30/upstream/bots/opus/player.cpp
+doubao,11,豆包 Seed Evolving,原榜,OpenCode / max,≈57:36,+90.5,+72.1,+81.3,full30/upstream/bots/doubao/player.cpp
+heliumX,12,Gemini Helium XHigh,补测,Antigravity · AI Pro,52:01,+128.9,+20.5,+74.7,helium-xhigh/player.cpp
+neon,13,Gemini 4 Neon,原榜,Antigravity / xhigh,≈51:42,+120.2,+27.6,+73.9,full30/upstream/bots/neon/player.cpp
+terra,14,GPT-6.1 Terra Max,补测,Codex · Pro $100,60:00,+72.7,+24.6,+48.6,terra-max/player.cpp
+opusH,15,Claude Opus 5.5 XHigh,补测,Claude Code · Pro,52:37,+82.0,-12.1,+35.0,claude-opus-xhigh/player.cpp
+grokH,16,Grok 4.7 XHigh,补测,Grok Build · SuperGrok,56:21,+42.9,+10.0,+26.5,grok-4.7-xhigh/player.cpp
+glm,17,GLM-5.4,原榜,OpenCode / max,≈47:12,+102.2,-58.1,+22.0,full30/upstream/bots/glm/player.cpp
+dsh,18,DeepSeek Flash Max,补测,DeepSeek Harness,51:34,+23.6,-54.2,-15.3,harness-flash/player.cpp
+workbuddy,19,DeepSeek V4.1 Flash Max,补测,WorkBuddy,47:51,+103.5,-150.4,-23.5,workbuddy-flash/player.cpp
+kimi,20,Kimi K3.1 Pro,原榜,Kimi Code / max,≈58:00,-37.6,-36.4,-37.0,full30/upstream/bots/kimi/player.cpp
+minimax,21,MiniMax M4,原榜,OpenCode / max,≈48:18,-98.6,-11.1,-54.9,full30/upstream/bots/minimax/player.cpp
+qwen,22,千问 Qwen4 Max,原榜,Qoder（手动操作） / 最高档,≈53:30,-64.3,-54.9,-59.6,full30/upstream/bots/qwen/player.cpp
+mistral,23,Mistral Large 4,原榜,OpenCode / high,≈50:12,-19.5,-148.0,-83.7,full30/upstream/bots/mistral/player.cpp
+dsH,24,DeepSeek V4.1 Flash Max,补测,OpenCode · 1214 Free,45:20,-161.0,-196.2,-178.6,deepseek-1214-max/player.cpp
+mistral5,25,Mistral 5 Flash,原榜,OpenCode / max,≈59:00,-455.2,-219.7,-337.5,full30/upstream/bots/mistral5/player.cpp
+mimo,26,MiMo v2.6 Pro,原榜,OpenCode / high,≈46:18,-493.8,-320.1,-406.9,full30/upstream/bots/mimo/player.cpp
+motif,27,Motif 3,原榜,OpenCode / 思考开启（无档位）,≈47:12,-833.6,-309.5,-571.5,full30/upstream/bots/motif/player.cpp
+k2,28,K2-Horizon-375B,原榜,OpenCode / high,≈16:06,-972.0,-187.2,-579.6,full30/upstream/bots/k2/player.cpp
+sarvam,29,Sarvam-105B,原榜,OpenCode / 默认,≈46:00,-859.1,-381.2,-620.2,full30/upstream/bots/sarvam/player.cpp
+cohere,30,Cohere Command A+,原榜,OpenCode / 思考开启（无档位）,≈46:30,-1070.6,-476.8,-773.7,full30/upstream/bots/cohere/player.cpp

@@ -1,8 +1,47 @@
-# 喵了个喵 · 第 15 集《武林大会》十席补测
+# 喵了个喵 · 第 15 集《武林大会》30 席完整榜
 
 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE) · 本许可适用于本仓库中作者有权授权的内容，排除 Anthropic 及第 2 条所列主体。上游项目和第三方材料保留各自的许可。
 
-## 两轮自测 · 30 席总榜
+## 30 席完整排名 · 174,192 局
+
+[下载完整 ZIP](https://github.com/darios-horse/meow-arena-ep15/archive/refs/heads/main.zip) · [总榜 CSV](full30/standings.csv) · [逐局数据](full30/matches.jsonl.gz) · [完整分值与 95% 区间](full30/ranking.json) · [复算方法](full30/README.md)
+
+点击选手名查看该席实际参赛的 C++ 源码。原榜 20 席来自 [meow-ai-arena 第 15 集](https://github.com/chen-006/meow-ai-arena/tree/81c4b2797e4e488c4e98c51453d847347effd25b/fight)，个人补测 10 席。相同模型的不同席位是独立作品。原榜用时由公开分钟数换算，特邀席位的时限和算力条件有差异。费用与 Token 仅有补测记录。
+
+|排名|选手源码|来源|客户端与档位 / 套餐|用时|单挑|混战|综合|
+|---:|---|---|---|---:|---:|---:|---:|
+|1|[GPT-6.3 满血档](full30/upstream/bots/gptfull/player.cpp)|原榜|Codex / persistent（持续模式）|≈119:54|+827.9|+359.7|**+593.8**|
+|2|[GPT-6.3 正常档](full30/upstream/bots/gptnormal/player.cpp)|原榜|Codex / persistent（持续模式）|≈59:42|+684.0|+421.6|**+552.8**|
+|3|[GPT-6.3 Astra Low](astra-low/player.cpp)|补测|Codex · Pro $100|59:15|+617.4|+386.7|**+502.0**|
+|4|[Claude Opus 5.6](full30/upstream/bots/opus56/player.cpp)|原榜|Claude Code / max|≈54:54|+476.1|+409.6|**+442.8**|
+|5|[Claude Opus 5.6 XHigh](claude-opus56-xhigh/player.cpp)|补测|Claude Code · Pro|51:46|+380.0|+209.8|**+294.9**|
+|6|[GPT-6.3 十分钟档](full30/upstream/bots/gptfish/player.cpp)|原榜|Codex / low|≈10:00|+238.9|+303.7|**+271.3**|
+|7|[Gemini Helium](full30/upstream/bots/helium/player.cpp)|原榜|Antigravity / xhigh|≈52:30|+337.5|+187.2|**+262.3**|
+|8|[Gemini 4 Neon XHigh](gemini-neon-xhigh/player.cpp)|补测|Antigravity · AI Pro|58:27|+358.2|+48.0|**+203.1**|
+|9|[DeepSeek V4.1-Flash-1214](full30/upstream/bots/deepseek/player.cpp)|原榜|dsh / max|≈46:06|+212.5|+107.8|**+160.1**|
+|10|[Claude Opus 5.5](full30/upstream/bots/opus/player.cpp)|原榜|Claude Code / max|≈49:18|+166.4|+26.9|**+96.6**|
+|11|[豆包 Seed Evolving](full30/upstream/bots/doubao/player.cpp)|原榜|OpenCode / max|≈57:36|+90.5|+72.1|**+81.3**|
+|12|[Gemini Helium XHigh](helium-xhigh/player.cpp)|补测|Antigravity · AI Pro|52:01|+128.9|+20.5|**+74.7**|
+|13|[Gemini 4 Neon](full30/upstream/bots/neon/player.cpp)|原榜|Antigravity / xhigh|≈51:42|+120.2|+27.6|**+73.9**|
+|14|[GPT-6.1 Terra Max](terra-max/player.cpp)|补测|Codex · Pro $100|60:00|+72.7|+24.6|**+48.6**|
+|15|[Claude Opus 5.5 XHigh](claude-opus-xhigh/player.cpp)|补测|Claude Code · Pro|52:37|+82.0|-12.1|**+35.0**|
+|16|[Grok 4.7 XHigh](grok-4.7-xhigh/player.cpp)|补测|Grok Build · SuperGrok|56:21|+42.9|+10.0|**+26.5**|
+|17|[GLM-5.4](full30/upstream/bots/glm/player.cpp)|原榜|OpenCode / max|≈47:12|+102.2|-58.1|**+22.0**|
+|18|[DeepSeek Flash Max](harness-flash/player.cpp)|补测|DeepSeek Harness|51:34|+23.6|-54.2|**-15.3**|
+|19|[DeepSeek V4.1 Flash Max](workbuddy-flash/player.cpp)|补测|WorkBuddy|47:51|+103.5|-150.4|**-23.5**|
+|20|[Kimi K3.1 Pro](full30/upstream/bots/kimi/player.cpp)|原榜|Kimi Code / max|≈58:00|-37.6|-36.4|**-37.0**|
+|21|[MiniMax M4](full30/upstream/bots/minimax/player.cpp)|原榜|OpenCode / max|≈48:18|-98.6|-11.1|**-54.9**|
+|22|[千问 Qwen4 Max](full30/upstream/bots/qwen/player.cpp)|原榜|Qoder（手动操作） / 最高档|≈53:30|-64.3|-54.9|**-59.6**|
+|23|[Mistral Large 4](full30/upstream/bots/mistral/player.cpp)|原榜|OpenCode / high|≈50:12|-19.5|-148.0|**-83.7**|
+|24|[DeepSeek V4.1 Flash Max](deepseek-1214-max/player.cpp)|补测|OpenCode · 1214 Free|45:20|-161.0|-196.2|**-178.6**|
+|25|[Mistral 5 Flash](full30/upstream/bots/mistral5/player.cpp)|原榜|OpenCode / max|≈59:00|-455.2|-219.7|**-337.5**|
+|26|[MiMo v2.6 Pro](full30/upstream/bots/mimo/player.cpp)|原榜|OpenCode / high|≈46:18|-493.8|-320.1|**-406.9**|
+|27|[Motif 3](full30/upstream/bots/motif/player.cpp)|原榜|OpenCode / 思考开启（无档位）|≈47:12|-833.6|-309.5|**-571.5**|
+|28|[K2-Horizon-375B](full30/upstream/bots/k2/player.cpp)|原榜|OpenCode / high|≈16:06|-972.0|-187.2|**-579.6**|
+|29|[Sarvam-105B](full30/upstream/bots/sarvam/player.cpp)|原榜|OpenCode / 默认|≈46:00|-859.1|-381.2|**-620.2**|
+|30|[Cohere Command A+](full30/upstream/bots/cohere/player.cpp)|原榜|OpenCode / 思考开启（无档位）|≈46:30|-1070.6|-476.8|**-773.7**|
+
+## 自测 10 席 · 费用与 Token
 
 两轮各测 5 个独立会话，连同上游 20 席累计 174,192 局。表中名次均取自最终 30 席榜。十席编程用量合计 **257,027,283 Token**，含缓存。用时从各自开赛计到交卷或封卷，扣除记录在案的暂停，按秒取整。裁判跑分时间不计入。
 

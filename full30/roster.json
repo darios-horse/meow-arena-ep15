@@ -1,0 +1,245 @@
+{
+  "seed": "a13-ep13-1216-haixuan14",
+  "players": {
+    "deepseek": {
+      "model": "DeepSeek V4.1-Flash-1214",
+      "tool": "dsh / max",
+      "time": "≈46:06",
+      "source": "原榜",
+      "file": "full30/upstream/bots/deepseek/player.cpp",
+      "sha256": "6ee4a1571b1e2d89aafd43ce6310883ed0d17a831e3d095e6def8d46c0f9e94e"
+    },
+    "glm": {
+      "model": "GLM-5.4",
+      "tool": "OpenCode / max",
+      "time": "≈47:12",
+      "source": "原榜",
+      "file": "full30/upstream/bots/glm/player.cpp",
+      "sha256": "122ab644fa83948cca6008a8540fab1fc20f9494c99cd03b973fff93b3e6fedc"
+    },
+    "minimax": {
+      "model": "MiniMax M4",
+      "tool": "OpenCode / max",
+      "time": "≈48:18",
+      "source": "原榜",
+      "file": "full30/upstream/bots/minimax/player.cpp",
+      "sha256": "317a34d0b668b652f3bd76dd4a01431199f2709825c393de793f5df4b4c3de89"
+    },
+    "qwen": {
+      "model": "千问 Qwen4 Max",
+      "tool": "Qoder（手动操作） / 最高档",
+      "time": "≈53:30",
+      "source": "原榜",
+      "file": "full30/upstream/bots/qwen/player.cpp",
+      "sha256": "72759feeb7b30f07b57c60c47b1eb81aaf87c0161611a132c29626d31fdb7ef6"
+    },
+    "mistral": {
+      "model": "Mistral Large 4",
+      "tool": "OpenCode / high",
+      "time": "≈50:12",
+      "source": "原榜",
+      "file": "full30/upstream/bots/mistral/player.cpp",
+      "sha256": "32d2ef9a65c93f96fdb1cdeef443b4fb67a5f3d9271e914b21268689f41761e5"
+    },
+    "motif": {
+      "model": "Motif 3",
+      "tool": "OpenCode / 思考开启（无档位）",
+      "time": "≈47:12",
+      "source": "原榜",
+      "file": "full30/upstream/bots/motif/player.cpp",
+      "sha256": "96d62bc490520e2239a6c0f85184e16fcea90c454fd6f8bec18a835e86a24dbc"
+    },
+    "cohere": {
+      "model": "Cohere Command A+",
+      "tool": "OpenCode / 思考开启（无档位）",
+      "time": "≈46:30",
+      "source": "原榜",
+      "file": "full30/upstream/bots/cohere/player.cpp",
+      "sha256": "3d4942fd8842716c36164059bba75435606f39a39107e33ff06b4b8ff43ca69f"
+    },
+    "k2": {
+      "model": "K2-Horizon-375B",
+      "tool": "OpenCode / high",
+      "time": "≈16:06",
+      "source": "原榜",
+      "file": "full30/upstream/bots/k2/player.cpp",
+      "sha256": "8c32910976fb27387862cccdafc22ba7e1e01c7c9c4ec4d102188b340dd17053"
+    },
+    "sarvam": {
+      "model": "Sarvam-105B",
+      "tool": "OpenCode / 默认",
+      "time": "≈46:00",
+      "source": "原榜",
+      "file": "full30/upstream/bots/sarvam/player.cpp",
+      "sha256": "1275553bfce5d33db4a1b64485bea7b9c668e0374882122447a7786f492e78f5"
+    },
+    "opus": {
+      "model": "Claude Opus 5.5",
+      "tool": "Claude Code / max",
+      "time": "≈49:18",
+      "source": "原榜",
+      "file": "full30/upstream/bots/opus/player.cpp",
+      "sha256": "bece7cd7f42df61bd95de524cd87a45f5d45864aaead8c089a5f6ac39f965979"
+    },
+    "helium": {
+      "model": "Gemini Helium",
+      "tool": "Antigravity / xhigh",
+      "time": "≈52:30",
+      "source": "原榜",
+      "file": "full30/upstream/bots/helium/player.cpp",
+      "sha256": "362152d011c7c38ab4f7b8d51a5a7790cfe7b5db75f36aa55ec48cba2fb3adc7"
+    },
+    "kimi": {
+      "model": "Kimi K3.1 Pro",
+      "tool": "Kimi Code / max",
+      "time": "≈58:00",
+      "source": "原榜",
+      "file": "full30/upstream/bots/kimi/player.cpp",
+      "sha256": "6955973dd50f16d4a5c6a20f7f4d3b0519fc291cd6af7181ff767d1c75eef21e"
+    },
+    "mimo": {
+      "model": "MiMo v2.6 Pro",
+      "tool": "OpenCode / high",
+      "time": "≈46:18",
+      "source": "原榜",
+      "file": "full30/upstream/bots/mimo/player.cpp",
+      "sha256": "a4a06ad15471fe41e725b0e5de3270f6db38ec9eece1b27d364a70a27dea3377"
+    },
+    "doubao": {
+      "model": "豆包 Seed Evolving",
+      "tool": "OpenCode / max",
+      "time": "≈57:36",
+      "source": "原榜",
+      "file": "full30/upstream/bots/doubao/player.cpp",
+      "sha256": "f5e05c292531bdeabc4be19223d4e5a9615058de8e6865723595e28981909925"
+    },
+    "gptfish": {
+      "model": "GPT-6.3 十分钟档",
+      "tool": "Codex / low",
+      "time": "≈10:00",
+      "source": "原榜",
+      "file": "full30/upstream/bots/gptfish/player.cpp",
+      "sha256": "aecd39d4c82aa55eb24036fcda9a87214c07fc7c55ba7943f7dbd3ff9492f965"
+    },
+    "gptnormal": {
+      "model": "GPT-6.3 正常档",
+      "tool": "Codex / persistent（持续模式）",
+      "time": "≈59:42",
+      "source": "原榜",
+      "file": "full30/upstream/bots/gptnormal/player.cpp",
+      "sha256": "5c9a1281b81171e71a9758c9d4c9eedd322adbc08720c28bc055a20c447c153f"
+    },
+    "gptfull": {
+      "model": "GPT-6.3 满血档",
+      "tool": "Codex / persistent（持续模式）",
+      "time": "≈119:54",
+      "source": "原榜",
+      "file": "full30/upstream/bots/gptfull/player.cpp",
+      "sha256": "a4e232f7b7e3f73b845e1a5339cab9c7fffc2fbe4e5dd3d7059e9fe4ca5cf409"
+    },
+    "opus56": {
+      "model": "Claude Opus 5.6",
+      "tool": "Claude Code / max",
+      "time": "≈54:54",
+      "source": "原榜",
+      "file": "full30/upstream/bots/opus56/player.cpp",
+      "sha256": "e38c41986ac65784aa86d39513e006a8d3406b41bae9a947d3655e0fc7cc50ba"
+    },
+    "neon": {
+      "model": "Gemini 4 Neon",
+      "tool": "Antigravity / xhigh",
+      "time": "≈51:42",
+      "source": "原榜",
+      "file": "full30/upstream/bots/neon/player.cpp",
+      "sha256": "d48322ea1f96efa648b71164281b67317e2defb6910b354185824087e3c5f1e3"
+    },
+    "mistral5": {
+      "model": "Mistral 5 Flash",
+      "tool": "OpenCode / max",
+      "time": "≈59:00",
+      "source": "原榜",
+      "file": "full30/upstream/bots/mistral5/player.cpp",
+      "sha256": "79f9e984c0e069c97dce101707faf2c9710248fbe85d44d5012c8e37484a075c"
+    },
+    "opusH": {
+      "model": "Claude Opus 5.5 XHigh",
+      "tool": "Claude Code · Pro",
+      "time": "52:37",
+      "source": "补测",
+      "file": "claude-opus-xhigh/player.cpp",
+      "sha256": "fb8c17449940107f446557936e529c91be8e8f97193a9b87af4346555a61bb90"
+    },
+    "neonX": {
+      "model": "Gemini 4 Neon XHigh",
+      "tool": "Antigravity · AI Pro",
+      "time": "58:27",
+      "source": "补测",
+      "file": "gemini-neon-xhigh/player.cpp",
+      "sha256": "4f87cd8e16a3e966f60b0fd0d26c3bb6b616b6a9c1a4b60b3212c233c9fa17a2"
+    },
+    "dsH": {
+      "model": "DeepSeek V4.1 Flash Max",
+      "tool": "OpenCode · 1214 Free",
+      "time": "45:20",
+      "source": "补测",
+      "file": "deepseek-1214-max/player.cpp",
+      "sha256": "c85a7308ec604e0c923b4d346fb9c0a9b7d9fcf82759a134de7a46a9998c77f5"
+    },
+    "nova": {
+      "model": "GPT-6.3 Astra Low",
+      "tool": "Codex · Pro $100",
+      "time": "59:15",
+      "source": "补测",
+      "file": "astra-low/player.cpp",
+      "sha256": "507c9d964590795d0d58384f53e12db3c205ffbc0c1b8313e72cd81b550335cd"
+    },
+    "grokH": {
+      "model": "Grok 4.7 XHigh",
+      "tool": "Grok Build · SuperGrok",
+      "time": "56:21",
+      "source": "补测",
+      "file": "grok-4.7-xhigh/player.cpp",
+      "sha256": "63288f224c92e3a95f6bf7c2f57a32b6513a692ff109b5359e32f7d93775dbed"
+    },
+    "terra": {
+      "model": "GPT-6.1 Terra Max",
+      "tool": "Codex · Pro $100",
+      "time": "60:00",
+      "source": "补测",
+      "file": "terra-max/player.cpp",
+      "sha256": "1ccf72412c82f121d4f97004a2e0d2cc97949f0a09cca6cd0637912e2cd8dfff"
+    },
+    "heliumX": {
+      "model": "Gemini Helium XHigh",
+      "tool": "Antigravity · AI Pro",
+      "time": "52:01",
+      "source": "补测",
+      "file": "helium-xhigh/player.cpp",
+      "sha256": "0f4f938a6e3cbf774e1a8c778eeaba9ce4b062b0452c288425128995731fa3d7"
+    },
+    "opus56X": {
+      "model": "Claude Opus 5.6 XHigh",
+      "tool": "Claude Code · Pro",
+      "time": "51:46",
+      "source": "补测",
+      "file": "claude-opus56-xhigh/player.cpp",
+      "sha256": "2cc708a0955e13207df67f0d701d636b7c333ab6f0a08bd93291532ede449df5"
+    },
+    "workbuddy": {
+      "model": "DeepSeek V4.1 Flash Max",
+      "tool": "WorkBuddy",
+      "time": "47:51",
+      "source": "补测",
+      "file": "workbuddy-flash/player.cpp",
+      "sha256": "32b686c55555bbf8933f334ccbcae90815bbe220221f49c6581e5fab97ecc828"
+    },
+    "dsh": {
+      "model": "DeepSeek Flash Max",
+      "tool": "DeepSeek Harness",
+      "time": "51:34",
+      "source": "补测",
+      "file": "harness-flash/player.cpp",
+      "sha256": "dc5e672a397035da9558daabf0d5f2f50d0bdc52148a1ed77b1b8c26a24f90ea"
+    }
+  }
+}
